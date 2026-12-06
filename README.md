@@ -1,6 +1,6 @@
 # SecuraX: AI-Powered IPsec VPN Protocol Analyzer & Security Assessment Framework
 
-> **Smart India Hackathon (SIH)** Solution: Deep Packet Inspection, Cryptographic Auditing, Anomaly Detection, and AI-Driven Hardening for IPsec VPNs.
+
 
 ---
 
@@ -42,24 +42,6 @@
 └────────────────────────────────────────────────────────┘
 ```
 
----
-
-### 🚀 Unified Run (Single Link - Frontend + Backend merged)
-
-Run everything on a single port (**`http://localhost:8000`**) with one command:
-
-```bash
-# On Windows, simply double-click or run:
-start.bat
-
-# Or run manually:
-cd vite-project && npm run build && cd ../backend && python app.py
-```
-
-* **Complete Web Application (Dashboard + API)**: [http://localhost:8000](http://localhost:8000)
-* **Interactive API Documentation (Swagger UI)**: [http://localhost:8000/docs](http://localhost:8000/docs)
-
----
 
 ### 💻 Developer Mode (Hot-Reloading)
 
