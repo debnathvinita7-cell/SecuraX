@@ -8,7 +8,6 @@ import {
   Settings,
   ShieldCheck,
   BrainCircuit,
-  User,
   ShieldAlert,
   FileCode,
 } from "lucide-react";
@@ -25,7 +24,6 @@ const navItems = [
   { key: "nav_config", defaultLabel: "Config Auditor", icon: FileCode, to: "/view" },
   { key: "nav_insights", defaultLabel: "AI Insights", icon: BrainCircuit, to: "/insights" },
   { key: "nav_settings", defaultLabel: "Settings", icon: Settings, to: "/settings" },
-  { key: "nav_about", defaultLabel: "About Us", icon: User, to: "/about" },
 ];
 
 function NetworkGraphic() {
